@@ -1,35 +1,47 @@
  This class represents a GUI class to present the game.
   the JFrame combine with JPanel.
   the frame include:
-  > - timer.
-  > - grade per agent.
-  > - resizeable frame.
+  - timer.
+  - grade per agent.
+  - resizeable frame.
  
 ### **Features:**<br />
 The arena has some features, such as:<br />
-• **_gg_**- represents the graph .<br />
-• **_agents_**- represents the agents in the game.<br />
-• **_pokemons_**- represents the pokemons in the game.<br />
-• **_info_**- represents the game info.<br />
+• **_ar_**- represents the arena data.<br />
+• **_w2f_**- represents the frame size.<br />
+• **_timeToEnd_**- represents the time to end the game.<br />
+• **_numLevel_**- represents the game level.<br />
+• **n1**- represents the id of the user.<br /> 
+• **entryScreen**- represents the entry screen.<br />
 
 ### **The methods in the class:**<br />
-_**Getters:**_<br />
-**_getAgents(String aa, directed_weighted_graph gg)_**- return the _agents parameter of the Arena.<br />
-**_getAgents()_**- return the _agents parameter of the Arena.<br />
-**_getPokemons()_**- return the _pokemons parameter of the Arena.<br />
-**_getGraph()_**- return the _gg parameter of the Arena.<br />
-**_get_info()_**- return the _info parameter of the Arena.<br />
+_**draw:**_<br />
+**_drawGraph(Graphics g)_**- draw the graph.<br />
+**_drawNode(node_data n, int r, Graphics g)_**- draw the nodes at the graph.<br />
+**_drawEdge(edge_data e, Graphics g)_**- draw the edge at the graph.<br />
 
 _**Setter:**_<br />
-_**setPokemons(List<CL_Pokemon> f)**_- set's the _pokemons parameter of the Arena.<br />
-_**setAgents(List<CL_Agent> f)**_- set's the _agents parameter of the Arena.<br />
-_**setGraph(directed_weighted_graph g)**_- set's the _gg parameter of the Arena.<br />
+**_setTimeToEnd(long time)_**- set's the timeToEnd parameter of the MyFrame.<br />
+**_setLevel(int level)_**- set's the numLevel parameter of the MyFrame.<br />
 
 _**Others:**_<br /> 
-_**json2Pokemons(String fs)-**_ return the list of pokemons parameter that was created from JSON file.<br />
-_**updateEdge(CL_Pokemon fr, directed_weighted_graph g)-**_ updates the pokemon edge.<br />
-_**isOnEdge(geo_location p, geo_location src, geo_location dest)-**_ make sure that the pokemon is on the edge.<br />
-_**isOnEdge(geo_location p, int s, int d, directed_weighted_graph g) -**_ make sure that the pokemon is on the edge.<br />
-_**isOnEdge(geo_location p, edge_data e, int type, directed_weighted_graph g)-**_ make sure that the pokemon is on the edge.<br />
-**GraphRange(directed_weighted_graph g)-**_ return the range of the graph that received.<br />
-**w2f(directed_weighted_graph g, Range2D frame)-**_ return the graph frame Range2Range.<br />
+**_update(Arena ar)_**- update the arena data at the frame.<br />
+**_paint(Graphics g)_**- make a repaint to the graphics.<br />
+**_updateFrame() _**- updates the size of the frame in order to make the frame resizeable.<br />
+**_initPanel()_**- create a myPanel according to MyFrame.<br />
+**_initLogin()_**- create a login screen.<br />
+
+###  MyPanel
+ This inner class represents a JPanel class to present the game in the JFrame.
+
+### **The methods in the class:**<br />
+_**draw:**_<br />
+**_drawValues(Graphics g)_**- draw all the grade per agent.<br />
+**_drawTimer(Graphics g)_**- draw the timer of the game.<br />
+**_drawLevel(Graphics g)_**- draw the level of the game.<br />
+**_drawInfo(Graphics g)_**- draw the info of the game.<br />
+**_drawPokemons(Graphics g)_**- draw all the pokemons on the graph.<br />
+**_drawAgents(Graphics g)_**- draw all the agents on the graph.<br />
+
+_**Other:**_<br /> 
+**_paintComponent(Graphics g)_**- make a repaint to the graphics.<br />
