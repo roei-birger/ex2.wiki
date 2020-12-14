@@ -7,7 +7,7 @@ If an agent eats pokemon it gets points and gets faster.<br />
 The points at the end of the game are the sum of all agent scores.
 
 ### **Features:**<br />
-Each pokemon has some features, such as:
+Each agent has some features, such as:
 
 • **_id_**- Each agent has his own id number.<br />
 • **_Value_**- The amount of points earned by the agent in eating the pokemons.<br />
