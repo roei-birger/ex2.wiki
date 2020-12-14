@@ -10,11 +10,11 @@ The points at the end of the game are the sum of all agent scores.
 Each agent has some features, such as:
 
 • **_id_**- Each agent has his own id number.<br />
-• **_Value_**- The amount of points earned by the agent in eating the pokemons.<br />
+• **_value_**- The amount of points earned by the agent in eating the pokemons.<br />
 • **_curr_node_**- represents the current agent node .<br />
 • **_curr_edge_**- represents the current agent edge.<br />
-• **_Speed_**- The speed of the agent.<br />
-• **_Pos_**- 3D location on the graph .<br />
+• **_speed_**- The speed of the agent.<br />
+• **_pos_**- 3D location on the graph .<br />
 • **_gg_**- represents the graph .<br />
 
 ### **The methods in the class:**<br />
