@@ -6,10 +6,10 @@ If an agent eats pokemon it gets points and gets faster.<br />
 ### **Features:**<br />
 Each pokemon has some features, such as:
 
-• **_Value_**- The amount of points earned by the agent in eating the pokemons.<br />
+• **_value_**- The amount of points earned by the agent in eating the pokemons.<br />
 • **_type_**- represents the type of the pokemon .<br />
 • **_edge_**- represents the edge that the pokemon is on.<br />
-• **_Pos_**- 3D location on the graph .<br />
+• **_pos_**- 3D location on the graph .<br />
 
 ### **The methods in the class:**<br />
 _**Getters:**_<br />
