@@ -1,1 +1,35 @@
 *** Welcome to the "POKEMON GO!" wiki!
+
+In this project, we used the infrastructure of a directed weighted graph.
+We have developed a game where a group of agents has to perform Pokemon eating by going along the graph depending on the side direction.
+Each edge weight, for each agent, plans a movement so that in the allotted time the agent will eat as many Pokemon as possible and thus achieve as high a score as possible.
+
+We were asked to meet the goals shown in the table -
+| Stage  |  Grade |
+|    0   | 147    |
+|    1   | 578   |
+|    2   | 275|
+|    3   | 615|
+|    4   | 333|
+|    5   | 704|
+|    6   | 85|
+|    7   | 437|
+|    8   | 130|
+|    9   | 511|
+|    10   | 210|
+|    11  | 2106|
+|    12  | 79|
+|    13  | 292|
+|    14   | 213|
+|    15  | 310|
+|    16   | 256|
+|    17   | 1365|
+|    18   | 40|
+|    19   | 337|
+|    20   | 110|
+|    21   | 422|
+|    22   | 187|
+|    23   | 1195|
+
+
+
