@@ -11,8 +11,8 @@ The arena has some features, such as:<br />
 • **_w2f_**- represents the frame size.<br />
 • **_timeToEnd_**- represents the time to end the game.<br />
 • **_numLevel_**- represents the game level.<br />
-• **n1**- represents the id of the user.<br /> 
-• **entryScreen**- represents the entry screen.<br />
+• **_n1_**- represents the id of the user.<br /> 
+• **_entryScreen_**- represents the entry screen.<br />
 
 ### **The methods in the class:**<br />
 _**draw:**_<br />
@@ -31,7 +31,7 @@ _**Others:**_<br />
 **_initPanel()_**- create a myPanel according to MyFrame.<br />
 **_initLogin()_**- create a login screen.<br />
 
-###  MyPanel
+###  MyPanel:
  This inner class represents a JPanel class to present the game in the JFrame.
 
 ### **The methods in the class:**<br />
