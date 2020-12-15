@@ -1,8 +1,8 @@
-*** Welcome to the "POKEMON GO!" wiki!
+*** Welcome to the "POKEMON GO!" Wiki!
 
 In this project, we used the infrastructure of a directed weighted graph.
-We have developed a game where a group of agents has to perform Pokemon eating by going along the graph depending on the side direction.
-Each edge weight, for each agent, plans a movement so that in the allotted time the agent will eat as many Pokemon as possible and thus achieve as high a score as possible.
+We have developed a game where a group of agents has to catch Pokemons by following along the graph's edges depending on the side direction.
+Each edge is weighted, and each agent plans a movement so that in the given time the agent will catch as many Pokemons as possible and in order to achieve the highest score possible.
 
 We were asked to meet the goals shown in the table -
 | Stage  |  Grade |
@@ -34,9 +34,9 @@ We were asked to meet the goals shown in the table -
 *** How to play?
 
 Running the game through the "Ex2" class.
-- Enter your ID
-- Choose the stage you want to play
-- Press 'start'
+- Enter your ID number
+- Choose the level you want to play
+- Press 'Start'
 
 
 [[https://github.com/roei-birger/ex2/blob/master/data/enter%20window.png]]
