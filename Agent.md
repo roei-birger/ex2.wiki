@@ -35,5 +35,5 @@ _**Others:**_<br />
 _**Update(String json)-**_ updates the agent's parameters from data at the JSON file.<br />
 _**toJSON()-**_ returns the CL_Agent data as JSON format.<br />
 _**isMoving()-**_ returns true if the CL_Agent is moving.<br />
-_**toString()**_- returns a string represents a robot.<br />
+_**toString()**_- returns a string represents a Pokemon.<br />
 
