@@ -39,10 +39,10 @@ Running the game through the "Ex2" class.
 - Press 'start'
 
 
-[[https://github.com/roei-birger/ex2/blob/master/enter%20window.png]]
+[[https://github.com/roei-birger/ex2/blob/master/data/enter%20window.png]]
 
 - Start playing:
 
 
-[[https://github.com/roei-birger/ex2/blob/master/game%20window.png]]
+[[https://github.com/roei-birger/ex2/blob/master/data/game%20window.png]]
 
