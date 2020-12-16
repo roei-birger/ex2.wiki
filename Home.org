@@ -32,8 +32,12 @@ We were asked to meet the goals shown in the table -
 |    23   | 1195|
 
 *** How to play?
+There are two options:<br />
+1.open the folder in the CMD add run the command line:
+    /java -jar Ex2.jar <ID_number><level_number>/.
 
-Running the game through the "Ex2" class.
+2.Running the game through the "Ex2" class.
+
 - Enter your ID number
 - Choose the level you want to play
 - Press 'Start'
